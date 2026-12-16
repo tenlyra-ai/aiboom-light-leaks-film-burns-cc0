@@ -1,0 +1,253 @@
+{
+  "pack": {
+    "id": "light-leaks-film-burns-v1",
+    "repo": "tenlyra-ai/aiboom-light-leaks-film-burns-cc0",
+    "version": "1.0.0",
+    "title": "25 Seamless 1080p Light Leaks, Film Burns & Cyber Glitches",
+    "license": "CC0-1.0",
+    "utm_source": "pack06_light_leaks",
+    "model": "vivix_w12",
+    "unit_cost_usd": 0.068,
+    "unit_credits": 25,
+    "aspect": "16:9",
+    "gen_resolution": "720p",
+    "output_resolution": "1920x1080",
+    "raw_seconds": 5,
+    "loop_seconds": 4.2,
+    "xfade_seconds": 0.8
+  },
+  "categories": [
+    {
+      "id": "01_Warm_35mm_Light_Leaks",
+      "label": "Warm 35mm Light Leaks",
+      "blend_mode": "Screen / Add",
+      "description": "Organic Kodak-inspired amber, golden-hour, tungsten crimson, and soft peach analog light leaks on pure #000000 black."
+    },
+    {
+      "id": "02_Vintage_Film_Burns",
+      "label": "Vintage Film Burns",
+      "blend_mode": "Screen / Linear Dodge",
+      "description": "Fiery 16mm emulsion burns, glowing red splice flashes, retro sepia gate blooms, and molten projector flares on pure black."
+    },
+    {
+      "id": "03_Anamorphic_Lens_Flares",
+      "label": "Anamorphic Lens Flares",
+      "blend_mode": "Screen / Add",
+      "description": "Widescreen horizontal cinema anamorphic light streaks in cobalt blue, champagne gold, teal-amber, ultraviolet, and crystal white."
+    },
+    {
+      "id": "04_Cyber_RGB_Glitches",
+      "label": "Cyber RGB Glitches",
+      "blend_mode": "Screen / Add",
+      "description": "High-energy RGB chromatic split streaks, neon VHS tracking glows, prism signal bursts, and electric cyan-magenta glitches on pure black."
+    },
+    {
+      "id": "05_Chromatic_Prism_Transitions",
+      "label": "Chromatic Prism Transitions",
+      "blend_mode": "Screen / Linear Dodge",
+      "description": "Iridescent crystal prism sweeps, diamond caustic light rays, spectral aurora veils, and rainbow halo flares on pure black."
+    }
+  ],
+  "clips": [
+    {
+      "index": 1,
+      "category": "01_Warm_35mm_Light_Leaks",
+      "slug": "amber_35mm_edge_leak",
+      "name": "Amber 35mm Edge Light Leak",
+      "blend_mode": "Screen",
+      "prompt": "Pure optical 35mm analog film light leak overlay on a 100% solid pitch-black #000000 background, warm glowing golden-amber and honey-orange light bleed softly blooming and drifting along the frame edges into deep black center, dreamy translucent optical refraction, smooth continuous fluid motion, zero objects, zero camera lens hardware, zero text, zero logos, pure abstract light glow on pure black void for Screen blend mode."
+    },
+    {
+      "index": 2,
+      "category": "01_Warm_35mm_Light_Leaks",
+      "slug": "golden_hour_bokeh_wash",
+      "name": "Golden Hour Bokeh Light Wash",
+      "blend_mode": "Screen",
+      "prompt": "Pure optical golden hour light leak and soft out-of-focus warm amber bokeh circles floating slowly across a 100% solid pitch-black #000000 background, dreamy sunlit honey-gold optical haze and gentle glowing orbs drifting organically, smooth continuous motion, zero objects, zero silhouettes, zero text, zero logos, designed strictly as an overlay on pure black background for Screen and Add blend mode."
+    },
+    {
+      "index": 3,
+      "category": "01_Warm_35mm_Light_Leaks",
+      "slug": "crimson_tungsten_corner_glow",
+      "name": "Crimson Tungsten Corner Leak",
+      "blend_mode": "Screen",
+      "prompt": "Pure analog 35mm film gate light leak on a 100% solid pitch-black #000000 background, rich glowing scarlet-red and warm tungsten-orange light blooming softly from the left and right corners with soft feathered gradient falloff into pure black, hypnotic smooth organic breathing light pulse, zero objects, zero text, zero logos, pure floating optical glow on pitch black void."
+    },
+    {
+      "index": 4,
+      "category": "01_Warm_35mm_Light_Leaks",
+      "slug": "vintage_peach_sun_flare",
+      "name": "Vintage Peach Sun Flare",
+      "blend_mode": "Screen",
+      "prompt": "Pure translucent warm peach, soft apricot, and pale champagne-gold analog optical light veil gliding gently across a 100% solid pitch-black #000000 background, silky ethereal film lens glow with delicate warm streaks and deep pure black negative space, smooth continuous drift, zero objects, zero people, zero text, zero logos, pure light leak overlay on pure black."
+    },
+    {
+      "index": 5,
+      "category": "01_Warm_35mm_Light_Leaks",
+      "slug": "warm_amber_double_exposure_streak",
+      "name": "Amber Double-Exposure Streaks",
+      "blend_mode": "Screen",
+      "prompt": "Overlapping warm amber-gold and burnt orange diagonal analog film light streaks flowing slowly across a 100% solid pitch-black #000000 background, glowing double-exposure optical ribbons with soft bokeh glow and pure pitch-black void between beams, smooth continuous motion, zero objects, zero text, zero logos, pure optical light overlay for video editing Screen blend mode."
+    },
+    {
+      "index": 6,
+      "category": "02_Vintage_Film_Burns",
+      "slug": "kodak_16mm_emulsion_burn",
+      "name": "16mm Emulsion Film Burn",
+      "blend_mode": "Screen",
+      "prompt": "Authentic vintage 16mm film burn overlay on a 100% solid pitch-black #000000 background, vivid glowing burnt-orange, cherry-red, and incandescent yellow-gold organic light blooms pulsing and swelling smoothly from edges across pitch black, soft optical halation and analog film light warmth, smooth continuous motion, zero frames, zero sprockets, zero text, zero logos, pure glowing film burn on solid black."
+    },
+    {
+      "index": 7,
+      "category": "02_Vintage_Film_Burns",
+      "slug": "fiery_red_splice_flash",
+      "name": "Fiery Red Splice Burn",
+      "blend_mode": "Linear Dodge",
+      "prompt": "Intense glowing crimson-red and molten tangerine analog film reel splice burn light waves surging smoothly across a 100% solid pitch-black #000000 background, luminous fiery ruby-orange optical flare blooming softly and receding back into deep black, smooth organic cinema light overlay, zero smoke texture, zero objects, zero text, zero logos, pure light burn on pure black."
+    },
+    {
+      "index": 8,
+      "category": "02_Vintage_Film_Burns",
+      "slug": "retro_sepia_gate_burn",
+      "name": "Retro Sepia Gate Burn",
+      "blend_mode": "Screen",
+      "prompt": "Warm retro vintage copper, sepia-amber, and incandescent cream film exposure burn glow undulating softly across a 100% solid pitch-black #000000 background, soft nostalgic Super 8 optical flare wash fading gently into pure black void, smooth continuous motion, zero dust borders, zero text, zero logos, pure optical light burn overlay for Screen blend mode."
+    },
+    {
+      "index": 9,
+      "category": "02_Vintage_Film_Burns",
+      "slug": "burnt_amber_projector_flare",
+      "name": "Projector Lamp Burn Flare",
+      "blend_mode": "Add",
+      "prompt": "Luminous flickering tungsten-gold and warm burnt-amber cinema projector lamp burn flare radiating softly across a 100% solid pitch-black #000000 background, rich glowing orange-gold optical light waves pulsing smoothly with deep pure black surroundings, zero projector hardware, zero objects, zero text, zero logos, pure light overlay on pitch black."
+    },
+    {
+      "index": 10,
+      "category": "02_Vintage_Film_Burns",
+      "slug": "molten_magenta_film_melt",
+      "name": "Molten Magenta-Orange Film Burn",
+      "blend_mode": "Screen",
+      "prompt": "Vibrant glowing crimson, hot magenta-rose, and molten tangerine analog film heat burn light blooms drifting organically over a 100% solid pitch-black #000000 background, luminous swirling optical color exposure leaks fading cleanly into pure pitch-black void, smooth continuous motion, zero objects, zero text, zero logos, pure light burn overlay."
+    },
+    {
+      "index": 11,
+      "category": "03_Anamorphic_Lens_Flares",
+      "slug": "cobalt_anamorphic_streak",
+      "name": "Cobalt Blue Anamorphic Flare",
+      "blend_mode": "Screen",
+      "prompt": "Sleek widescreen cinema anamorphic lens flare overlay on a 100% solid pitch-black #000000 background, razor-clean luminous electric cobalt-blue and bright cyan horizontal optical light streaks gliding smoothly across center frame with soft central glow halo, pure sci-fi cinema optics, smooth continuous motion, zero objects, zero camera lens, zero text, zero logos, pure light flare on pitch black."
+    },
+    {
+      "index": 12,
+      "category": "03_Anamorphic_Lens_Flares",
+      "slug": "gold_cinema_anamorphic_sweep",
+      "name": "Golden Cinema Anamorphic Sweep",
+      "blend_mode": "Screen",
+      "prompt": "Luxury warm champagne-gold horizontal anamorphic cinema lens flare beam sweeping slowly across a 100% solid pitch-black #000000 background, refined glowing golden horizontal light streak with subtle warm optical rings and soft star bloom, pure pitch-black void around the light, smooth continuous motion, zero objects, zero text, zero logos."
+    },
+    {
+      "index": 13,
+      "category": "03_Anamorphic_Lens_Flares",
+      "slug": "teal_orange_hollywood_flare",
+      "name": "Teal & Amber Anamorphic Flare",
+      "blend_mode": "Add",
+      "prompt": "Hollywood widescreen anamorphic lens flare overlay on a 100% solid pitch-black #000000 background, glowing teal-cyan horizontal optical streak paired with a warm golden-amber translucent lens halo gliding smoothly across pitch black, clean cinematic optical refraction, smooth continuous motion, zero objects, zero text, zero logos."
+    },
+    {
+      "index": 14,
+      "category": "03_Anamorphic_Lens_Flares",
+      "slug": "ultraviolet_scifi_lens_beam",
+      "name": "Ultraviolet Sci-Fi Lens Beam",
+      "blend_mode": "Screen",
+      "prompt": "Sleek neon ultraviolet, electric violet, and soft lavender horizontal anamorphic optical light beams shimmering smoothly across a 100% solid pitch-black #000000 background, crisp glowing horizontal sci-fi light rays with soft chromatic halo against pure pitch black, smooth continuous motion, zero objects, zero text, zero logos."
+    },
+    {
+      "index": 15,
+      "category": "03_Anamorphic_Lens_Flares",
+      "slug": "crystal_white_optical_flare",
+      "name": "Crystal White Optical Flare",
+      "blend_mode": "Add",
+      "prompt": "Pure luminous silver-white diamond optical lens flare with razor-clean horizontal anamorphic light rays and subtle icy blue optical diffraction rings gliding gently across a 100% solid pitch-black #000000 background, crisp luxury commercial light overlay, smooth continuous motion, zero objects, zero text, zero logos."
+    },
+    {
+      "index": 16,
+      "category": "04_Cyber_RGB_Glitches",
+      "slug": "cyber_rgb_chromatic_scan",
+      "name": "Cyber RGB Chromatic Scan",
+      "blend_mode": "Screen",
+      "prompt": "Abstract cyber RGB chromatic glitch light overlay on a 100% solid pitch-black #000000 background, glowing electric cyan, hot magenta, and neon red horizontal light glitch bars and chromatic aberration streaks pulsing smoothly across pure black void, clean digital light energy for Screen blend mode, zero text, zero numbers, zero UI, zero logos, smooth rhythmic motion."
+    },
+    {
+      "index": 17,
+      "category": "04_Cyber_RGB_Glitches",
+      "slug": "neon_vhs_tracking_glitch",
+      "name": "Neon VHS Tracking Glitch",
+      "blend_mode": "Screen",
+      "prompt": "Retro-futuristic neon VHS tracking distortion light overlay on a 100% solid pitch-black #000000 background, slender glowing cyan, electric pink, and white horizontal analog scanline distortion streaks and subtle RGB chromatic displacement waves shimmering across pure pitch black, zero text, zero timestamps, zero logos, smooth continuous glitch motion."
+    },
+    {
+      "index": 18,
+      "category": "04_Cyber_RGB_Glitches",
+      "slug": "digital_prism_signal_burst",
+      "name": "Digital Prism Signal Burst",
+      "blend_mode": "Linear Dodge",
+      "prompt": "Vivid holographic RGB digital glitch signal overlay on a 100% solid pitch-black #000000 background, crisp horizontal neon red, green, blue, and cyan chromatic light bands slicing and flickering rhythmically across deep black void, sleek futuristic motion graphics overlay, zero text, zero letters, zero icons, zero logos."
+    },
+    {
+      "index": 19,
+      "category": "04_Cyber_RGB_Glitches",
+      "slug": "electric_cyan_matrix_pulse",
+      "name": "Electric Cyan Data Glitch",
+      "blend_mode": "Add",
+      "prompt": "Sleek glowing electric cyan and cobalt-blue horizontal digital light scanlines and subtle luminous glitch light bars pulsing smoothly across a 100% solid pitch-black #000000 background, clean sci-fi optical energy interference against pitch black void, zero characters, zero text, zero UI windows, zero logos."
+    },
+    {
+      "index": 20,
+      "category": "04_Cyber_RGB_Glitches",
+      "slug": "acid_magenta_cyber_static",
+      "name": "Acid Magenta Cyber Glitch",
+      "blend_mode": "Screen",
+      "prompt": "Vibrant glowing acid magenta, electric violet, and neon cyan horizontal cyber glitch light streaks and chromatic static waves pulsing energetically on a 100% solid pitch-black #000000 background, crisp luminous cyberpunk light distortion for Screen blend mode, zero text, zero logos, zero faces, pure glowing glitch light on solid black."
+    },
+    {
+      "index": 21,
+      "category": "05_Chromatic_Prism_Transitions",
+      "slug": "rainbow_crystal_prism_sweep",
+      "name": "Rainbow Crystal Prism Sweep",
+      "blend_mode": "Screen",
+      "prompt": "Luminous spectral rainbow crystal prism light beams sweeping smoothly diagonally across a 100% solid pitch-black #000000 background, jewel-like cyan, violet, magenta, gold, and emerald optical light dispersion refracting cleanly into pure pitch-black void, smooth continuous motion, zero glass object visible, zero text, zero logos."
+    },
+    {
+      "index": 22,
+      "category": "05_Chromatic_Prism_Transitions",
+      "slug": "diamond_caustic_light_rays",
+      "name": "Diamond Caustic Light Rays",
+      "blend_mode": "Linear Dodge",
+      "prompt": "Sparkling prismatic white, icy cyan, and soft violet optical glass caustic light rays and crystalline light reflections gliding gracefully across a 100% solid pitch-black #000000 background, luxury iridescent diamond dispersion glow on pure pitch black, smooth continuous motion, zero objects, zero text, zero logos."
+    },
+    {
+      "index": 23,
+      "category": "05_Chromatic_Prism_Transitions",
+      "slug": "aurora_spectral_veil_wipe",
+      "name": "Aurora Spectral Prism Veil",
+      "blend_mode": "Screen",
+      "prompt": "Ethereal translucent iridescent cyan, emerald, electric blue, and rose-magenta chromatic light veil sweeping smoothly across a 100% solid pitch-black #000000 background, dreamy glowing prism refraction mist with soft feathered falloff into pure pitch black, smooth continuous flow, zero objects, zero text, zero logos."
+    },
+    {
+      "index": 24,
+      "category": "05_Chromatic_Prism_Transitions",
+      "slug": "iridescent_halo_ring_flare",
+      "name": "Iridescent Prism Halo Flare",
+      "blend_mode": "Screen",
+      "prompt": "Luminous soft circular rainbow optical prism halo ring blooming and rotating gently on a 100% solid pitch-black #000000 background, delicate spectral chromatic lens ring in cyan, gold, rose, and violet floating cleanly in pitch-black void, smooth hypnotic motion, zero objects, zero text, zero logos."
+    },
+    {
+      "index": 25,
+      "category": "05_Chromatic_Prism_Transitions",
+      "slug": "holographic_prism_diagonal_wipe",
+      "name": "Holographic Prism Diagonal Wipe",
+      "blend_mode": "Add",
+      "prompt": "Clean luminous holographic spectral prism light ribbon in cyan, violet, warm gold, and magenta sweeping diagonally across a 100% solid pitch-black #000000 background, crisp feathered optical light wipe transition with glowing refraction trails and pure black void, smooth continuous motion, zero objects, zero text, zero logos."
+    }
+  ]
+}
